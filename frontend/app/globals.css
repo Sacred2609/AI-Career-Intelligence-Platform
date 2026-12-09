@@ -1,0 +1,94 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-main: #0B1020;
+  --bg-sidebar: #101426;
+  --bg-card: #18223A;
+  --bg-elevated: #202C46;
+  --bg-input: #141E33;
+  --border-default: #29334B;
+  --border-subtle: #35415B;
+  --text-primary: #F5F7FC;
+  --text-secondary: #A1AEC8;
+  --text-muted: #71809D;
+  --accent-violet: #7657F6;
+  --accent-lavender: #A78BFA;
+  --accent-cyan: #65D6E8;
+  --status-success: #34D399;
+  --status-warning: #FBBF24;
+  --status-error: #F87171;
+}
+
+html,
+body {
+  background-color: #0B1020;
+  color: #F5F7FC;
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: "Space Grotesk", "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+code, pre, .font-mono {
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+/* Global Dark Theme Normalization across all pages */
+.bg-slate-50 {
+  background-color: #0B1020 !important;
+}
+.bg-white,
+.bg-white\/95 {
+  background-color: #18223A !important;
+}
+.bg-slate-100 {
+  background-color: #202C46 !important;
+}
+.border-slate-200,
+.border-slate-300,
+.border-slate-100 {
+  border-color: #29334B !important;
+}
+.text-slate-900,
+.text-slate-800 {
+  color: #F5F7FC !important;
+}
+.text-slate-700,
+.text-slate-600 {
+  color: #A1AEC8 !important;
+}
+.text-slate-500,
+.text-slate-400 {
+  color: #71809D !important;
+}
+input,
+select,
+textarea {
+  background-color: #141E33 !important;
+  color: #F5F7FC !important;
+  border-color: #35415B !important;
+}
+input::placeholder,
+textarea::placeholder {
+  color: #71809D !important;
+}
+
+/* Custom subtle scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0B1020;
+}
+::-webkit-scrollbar-thumb {
+  background: #35415B;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #7657F6;
+}
